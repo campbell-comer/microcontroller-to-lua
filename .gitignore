@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# generated artifacts
+output/
+cleaned-controllers/
+
+# third-party format reference, no published license (see references/README.md)
+references/sw-rs/
+
+# OS noise
+.DS_Store
+Thumbs.db

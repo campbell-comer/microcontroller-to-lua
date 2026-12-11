@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><vehicle data_version="3" bodies_id="1616"><authors/><bodies><body unique_id="1616"><components><c d="microprocessor"><o r="1,0,0,0,1,0,0,0,1" sc="10"><microprocessor_definition name="lua script" description="No description set." width="1" length="2" id_counter="42" id_counter_node="8"><nodes><n id="6" component_id="38"><node label="comp_in" mode="1" type="5" description="The input signal to be processed."/></n><n id="7" component_id="40"><node label="num_out" type="1" description="The input signal to be processed."><position z="1"/></node></n></nodes><group><data type="16448"><inputs/><outputs/></data><components><c type="56"><object id="41" script="-- EXAMPLE LUA SCRIPT
+function onTick()
+	value = input.getNumber(1)			 -- Read the first number from the script's composite input
+	output.setNumber(1, value * 10)		-- Write a number to the script's composite output
+end
+
+-- Draw function that will be executed when this script renders to a screen
+function onDraw()
+	w = screen.getWidth()				  -- Get the screen's width and height
+	h = screen.getHeight()					
+	screen.setColor(0, 255, 0)			 -- Set draw color to green
+	screen.drawCircleF(w / 2, h / 2, 30)   -- Draw a 30px radius circle in the center of the screen
+end"><pos x="-2.25" y="-1.25"/><in1 component_id="38"/></object></c><c type="31"><object id="42" i="5"><pos x="-1" y="-1"/><in1 component_id="41"/></object></c></components><components_bridge><c type="4"><object id="38"><pos x="-3.75" y="-1"/></object></c><c type="3"><object id="40"><pos x="0.25" y="-1"/><in1 component_id="42"/></object></c></components_bridge><groups/></group></microprocessor_definition><vp y="1"/><logic_slots><slot/><slot/></logic_slots></o></c></components></body></bodies><logic_node_links/></vehicle>
